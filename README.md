@@ -35,7 +35,7 @@ baodaowenyu/
 │   ├── index.html app.js style.css README.md
 │   ├── vendor\               maplibre-gl 4.7.1（BSD-3，随包，无公网 CDN）
 │   └── data\ tiles\          离线快照与低层级瓦片（由 pipeline 生成）
-├── data\                     raw\ derived\ db\tw_20261001.dump\ + registry.csv + DATA_SOURCES.md
+├── data\                     raw\ derived\ db\tw_20261030.dump + DATA_SOURCES.md
 ├── eval\                     30 题问答基准 + 300 条消歧评测 + 裸模型消融（eval_qa30.py）
 ├── docs\                     部署说明 · 已知限制与改进项 · 用户试用量表 · 开源及第三方资源使用清单
 ├── tools\                    技术报告生成（gen_docs.py 生成器 / build_docs.py 安全落盘）
